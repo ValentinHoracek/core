@@ -6,7 +6,7 @@ Each part is its own repository. This one brings them together in one workspace 
 | Repository | What it is for | Status |
 |---|---|---|
 | [core-agentic](https://github.com/ValentinHoracek/core-agentic) | Claude Code skills that plan, build and review software | In use |
-| [core-architecture](https://github.com/ValentinHoracek/core-architecture) | Architecture rules for .NET, checked by unit tests | Early draft |
+| [core-architecture](https://github.com/ValentinHoracek/core-architecture) | Architecture rules for .NET, checked by unit tests | Alpha, tested |
 | [core-devops](https://github.com/ValentinHoracek/core-devops) | Reusable CI/CD pipeline templates | Planned |
 | [core-qa](https://github.com/ValentinHoracek/core-qa) | Shared testing tools | Planned |
 | [core-docs](https://github.com/ValentinHoracek/core-docs) | Documentation generated from code | Planned |
